@@ -1,0 +1,121 @@
+*{
+     font-family: 'Poppins', sans-serif;
+}
+.section_1{
+    display: flex;
+    font-size: 42px;
+    font-weight: bold;
+}
+.section_1 .first{
+    background-color: chocolate;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+     height: 700px;
+
+}
+.section_1 .second{
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 50%;
+    height:auto;
+}
+
+/* end section 1 */
+
+
+/* start section 2 */
+.section_2{
+    padding: 100px 1%;
+    display: grid;
+    grid-template-columns: repeat(4 , minmax(250px,1fr));
+    gap: 10px;
+}
+.section_2 img{
+ display: block;
+ width: 100%;
+ height: 300px;
+}
+/* end section 2 */
+
+
+/* start section 3 */
+.section_3{
+    display: grid;
+    grid-template-columns: repeat(4 , minmax(20px,1fr));
+   border: 7px solid chocolate;
+   align-items: center;
+    
+}
+.section_3 h2 {
+    font-size: 70px;
+    font-weight: bold;
+    background-color: aquamarine;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    height: 100px;
+    margin:0;
+}
+
+
+/* end section 3 */
+
+/* start section 4 */
+.section_4{
+    margin-top: 10%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr) auto auto;
+    grid-template-rows: auto auto auto;
+    grid-template-areas: "black black" "orange green" "blue blue";
+    gap: 10px;
+}
+.section_4 div:first-child,
+.section_4 div:last-child
+{
+height: 80px;
+}
+.section_4 div{
+    height: 240px;
+}
+.black{
+   grid-area: black;
+    background-color: black;
+}
+.orange{
+    grid-area: orange;
+    background-color: orange;
+}
+.green{
+    grid-area: green;
+    background-color: green;
+}
+.blue{
+    grid-area: blue;
+    background-color: blue;
+}
+
+/*  start section 5 */
+.section_5{
+    /* 
+    display: grid;
+    grid-template-columns: repeat(9,1fr);
+    grid-template-rows: auto;
+    height: 700px;*/
+    margin-top: 10%;
+    text-align: center;   
+    font-size: 40px; 
+    display: flex;
+    height: 700px;
+}
+.section_5 h2{
+ padding-top: 2%;
+ flex: 1;
+}
+
+
+/* end section 5 */
